@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Folder Notification Control</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>Folder Notification Control</h1>
+      <p class="subtitle">Elige qué carpetas activan el contador, los avisos y los sonidos nativos de Thunderbird.</p>
+    </header>
+
+    <p class="hint">Solo las carpetas seleccionadas pueden activar el contador, los avisos y los sonidos nativos. Las preferencias de Thunderbird para avisos y sonidos no se modifican y se siguen configurando en sus ajustes nativos. No se muestran las carpetas especiales (Enviados, Borradores, Papelera, Spam, Archivo, etc.) ni las virtuales, porque Thunderbird no las usa para estos avisos. La selección es exacta: marcar una carpeta no marca sus subcarpetas.</p>
+
+    <section class="selected-panel" aria-labelledby="selected-heading">
+      <h2 id="selected-heading">Carpetas seleccionadas <span id="selected-count" class="count"></span></h2>
+      <div id="selected-summary" class="selected-summary"></div>
+    </section>
+
+    <form id="selection-form" novalidate>
+      <div id="accounts-container" class="accounts-container" aria-live="polite">
+        <p class="empty">Cargando carpetas…</p>
+      </div>
+      <div class="actions">
+        <button type="submit" id="save-button" class="primary" disabled>Guardar selección</button>
+        <button type="button" id="discard-button" disabled>Descartar cambios</button>
+        <span id="status" class="status" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

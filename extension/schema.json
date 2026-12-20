@@ -1,0 +1,71 @@
+[
+  {
+    "namespace": "folderNotificationControl",
+    "description": "Folder selection and native notification filtering for Folder Notification Control.",
+    "types": [
+      {
+        "id": "Folder",
+        "type": "object",
+        "properties": {
+          "uri": { "type": "string" },
+          "name": { "type": "string" },
+          "path": { "type": "string" },
+          "depth": { "type": "integer" }
+        }
+      },
+      {
+        "id": "Account",
+        "type": "object",
+        "properties": {
+          "key": { "type": "string" },
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "hostname": { "type": "string" },
+          "identity": { "type": "string" },
+          "folders": {
+            "type": "array",
+            "items": { "$ref": "Folder" }
+          }
+        }
+      },
+      {
+        "id": "State",
+        "type": "object",
+        "properties": {
+          "accounts": {
+            "type": "array",
+            "items": { "$ref": "Account" }
+          },
+          "selected": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    ],
+    "functions": [
+      {
+        "name": "getState",
+        "type": "function",
+        "description": "Returns eligible accounts, folders and the current selection.",
+        "async": true,
+        "parameters": [],
+        "returns": { "$ref": "State" }
+      },
+      {
+        "name": "setSelectedFolders",
+        "type": "function",
+        "description": "Persists and applies the exact folder URIs that should trigger native notifications.",
+        "async": true,
+        "parameters": [
+          {
+            "name": "folderURIs",
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        ],
+        "returns": { "$ref": "State" }
+      }
+    ]
+  }
+]

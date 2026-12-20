@@ -1,0 +1,28 @@
+{
+  "manifest_version": 2,
+  "name": "Folder Notification Control",
+  "description": "Choose which mail folders trigger Thunderbird's native notifications, sounds and badge counter.",
+  "version": "2.0.1",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "folder-notification-control@local.invalid",
+      "strict_min_version": "162.0",
+      "strict_max_version": "162.*"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "experiment_apis": {
+    "folderNotificationControl": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": ["addon_parent"],
+        "paths": [["folderNotificationControl"]],
+        "script": "api.js",
+        "events": ["startup"]
+      }
+    }
+  }
+}
