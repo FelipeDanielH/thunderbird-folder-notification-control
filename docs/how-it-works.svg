@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-labelledby="title desc">
+ <title id="title">How Folder Notification Control works</title>
+ <desc id="desc">Three unread messages in the selected Work folder contribute to native alerts and badge. Five unread messages in the unselected Inbox are excluded.</desc>
+ <rect width="800" height="250" rx="18" fill="#eef3f8"/>
+ <g font-family="system-ui, sans-serif">
+  <rect x="25" y="25" width="300" height="200" rx="12" fill="white" stroke="#cbd5e1"/>
+  <text x="45" y="60" font-size="21" font-weight="700" fill="#182c47">Choose your folders</text>
+  <rect x="45" y="78" width="260" height="51" rx="8" fill="#e8f5ee"/>
+  <rect x="59" y="94" width="19" height="19" rx="4" fill="#18734c"/>
+  <path d="m63 103 4 4 7-8" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="91" y="111" font-size="17" font-weight="600" fill="#164b36">Work</text>
+  <text x="289" y="110" text-anchor="end" font-size="15" fill="#164b36">3 unread</text>
+  <rect x="45" y="144" width="260" height="51" rx="8" fill="#f1f4f8"/>
+  <rect x="59" y="160" width="19" height="19" rx="4" fill="white" stroke="#8b99ad"/>
+  <text x="91" y="177" font-size="17" fill="#526477">Inbox</text>
+  <text x="289" y="176" text-anchor="end" font-size="15" fill="#526477">5 unread</text>
+  <path d="M340 104H418m-9-8 9 8-9 8" stroke="#18734c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M340 169H377" stroke="#93a3b5" stroke-width="2" stroke-dasharray="4 5"/>
+  <path d="m380 162 14 14m0-14-14 14" stroke="#93a3b5" stroke-width="2" stroke-linecap="round"/>
+  <rect x="434" y="25" width="341" height="200" rx="12" fill="#152e49"/>
+  <text x="458" y="60" font-size="21" font-weight="700" fill="white">Native notifications</text>
+  <rect x="458" y="82" width="68" height="68" rx="16" fill="#3678b5"/>
+  <rect x="472" y="103" width="40" height="27" rx="4" fill="none" stroke="white" stroke-width="2"/>
+  <path d="m473 104 19 14 19-14" fill="none" stroke="white" stroke-width="2"/>
+  <circle cx="519" cy="87" r="19" fill="#f6c85d" stroke="#152e49" stroke-width="3"/>
+  <text x="519" y="93" text-anchor="middle" fill="#152e49" font-size="18" font-weight="800">3</text>
+  <text x="547" y="108" font-size="17" font-weight="600" fill="white">Unread badge</text>
+  <text x="547" y="132" font-size="15" fill="#c6dcf0">New-mail alerts and sound</text>
+  <text x="458" y="188" font-size="15" fill="#c6dcf0">Only selected folders contribute.</text>
+ </g>
+</svg>
